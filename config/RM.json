@@ -1,0 +1,20 @@
+{
+  "region": "RM",
+  "nombre_region_sies": "Metropolitana",
+  "cod_region_ide": 13,
+  "cut_region_comunas": "13",
+  "crs_ide": "EPSG:32719",
+  "crs_comunas": "EPSG:4326",
+  "umbral_matricula_exclusion": 250,
+  "umbral_cercania_m": 100,
+  "umbral_borde_comunal_m": 100,
+  "excluir_cod_inst": [54],
+  "excluir_nombre_contiene": ["CONVENIO"],
+  "archivos": {
+    "matricula": "datos/matriculas_2025_RM.csv",
+    "ide": "datos/Establecimientos_educacion_superior_IDE.geojson",
+    "comunas": "datos/COMUNAS_v1.shp"
+  },
+  "reglas": "reglas/RM",
+  "salidas": "salidas/RM"
+}

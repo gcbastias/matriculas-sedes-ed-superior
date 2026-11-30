@@ -1,0 +1,7 @@
+# Datos de entrada y salidas generadas: no se versionan (base SIES por estudiante, capas IDE y SUBDERE)
+datos/*
+!datos/.gitkeep
+!datos/README.md
+salidas/
+__pycache__/
+*.pyc
